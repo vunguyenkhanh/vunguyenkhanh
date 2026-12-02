@@ -63,5 +63,5 @@ Like My Work?
 
 #
 
-<p align="center">This <i>README</i> file is generated <b>every 3 hours</b>!</br>Last refresh: <b> Tuesday, December 1 at 10:14 PM GMT+7 </b><br />Currently, the weather in <b> Ho Chi Minh City, Vietnam </b> is: <b> 30°C, <i>clear sky</i></b></br>Today, the sun rises at <b>05:56 AM</b> and sets at <b>05:28 PM</b>.</p>
+<p align="center">This <i>README</i> file is generated <b>every 3 hours</b>!</br>Last refresh: <b> Wednesday, December 2 at 9:58 PM GMT+7 </b><br />Currently, the weather in <b> Ho Chi Minh City, Vietnam </b> is: <b> 28°C, <i>moderate rain</i></b></br>Today, the sun rises at <b>05:56 AM</b> and sets at <b>05:28 PM</b>.</p>
 </div>
